@@ -1,0 +1,8 @@
+*.pth
+*.pt
+database.db
+__pycache__/
+split_data/
+static/uploads/
+static/processed/
+instance/
